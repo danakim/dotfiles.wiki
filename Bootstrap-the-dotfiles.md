@@ -1,0 +1,1 @@
+wget -O - https://raw.githubusercontent.com/danakim/dotfiles/master/bootstrapme.sh | bash
